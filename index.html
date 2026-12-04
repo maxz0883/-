@@ -1,140 +1,116 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Простой блог о защите данных и цифровой приватности." />
-    <title>Данные под защитой — блог о цифровой приватности</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <header class="site-header" aria-label="Основная навигация">
-        <a class="brand" href="#top" aria-label="Данные под защитой">
-          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span>Данные под защитой</span>
-        </a>
-        <nav class="nav-links">
-          <a href="#posts">Посты</a>
-          <a href="#checklist">Чеклист</a>
-          <a class="nav-link-accent" href="#about">О блоге</a>
-        </nav>
-      </header>
-
-      <main id="top">
-        <section class="hero" aria-labelledby="hero-title">
-          <div class="hero-copy">
-            <p class="eyebrow"><span class="eyebrow-dot"></span>Блог о цифровой приватности</p>
-            <h1 id="hero-title">Безопасность начинается с <em>простых привычек</em></h1>
-            <p class="hero-text">
-              Понятно рассказываем, как беречь аккаунты, устройства и личную информацию каждый день — без сложных терминов и лишней тревоги.
-            </p>
-            <a class="button button-primary" href="#posts">Читать посты <span aria-hidden="true">↓</span></a>
-          </div>
-          <aside class="hero-note" aria-label="Новая заметка">
-            <div class="note-topline"><span class="note-label">Новая заметка</span><span class="note-date">05.11.2026</span></div>
-            <div class="note-icon" aria-hidden="true">
-              <svg viewBox="0 0 32 32" fill="none"><path d="M8 14.5V11a8 8 0 0 1 16 0v3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="5.5" y="13.5" width="21" height="14" rx="3" stroke="currentColor" stroke-width="1.7"/><circle cx="16" cy="20.5" r="1.5" fill="currentColor"/><path d="M16 22v2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-            </div>
-            <h2>Как проверить утечки данных за 10 минут</h2>
-            <p>Небольшой план действий, который поможет понять, какие аккаунты стоит защитить в первую очередь.</p>
-            <a href="#post-leaks" class="text-link">Открыть заметку <span aria-hidden="true">↗</span></a>
-          </aside>
-        </section>
-
-        <section class="principles" aria-label="Основные принципы">
-          <div><span class="principle-number">01</span><strong>Сначала база</strong><small>Пароли, обновления, резервные копии</small></div>
-          <div><span class="principle-number">02</span><strong>Потом детали</strong><small>Приватность, разрешения, устройства</small></div>
-          <div><span class="principle-number">03</span><strong>Регулярно</strong><small>Пять минут раз в месяц лучше аврала</small></div>
-        </section>
-
-        <section class="posts-section" id="posts" aria-labelledby="posts-title">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Свежие материалы</p>
-              <h2 id="posts-title">Посты о защите данных</h2>
-            </div>
-            <p class="post-count" id="post-count">5 материалов</p>
-          </div>
-
-          <div class="filters" role="group" aria-label="Фильтр постов">
-            <button class="filter-button is-active" data-filter="all">Все</button>
-            <button class="filter-button" data-filter="аккаунты">Аккаунты</button>
-            <button class="filter-button" data-filter="устройства">Устройства</button>
-            <button class="filter-button" data-filter="приватность">Приватность</button>
-          </div>
-
-          <div class="posts-grid" id="posts-grid">
-            <article class="post-card post-card-featured" data-category="аккаунты" id="post-leaks">
-              <div class="post-meta"><span class="post-tag">Аккаунты</span><span>6 минут чтения</span></div>
-              <h3>Как проверить утечки данных за 10 минут</h3>
-              <p>Что делать, если ваш email оказался в базе утечки, и как быстро закрыть самые уязвимые места.</p>
-              <div class="post-footer"><time datetime="2026-11-05">05 ноября 2026</time><button class="read-button" data-read>Читать <span aria-hidden="true">↗</span></button></div>
-              <div class="post-full"><p>Начните с важных аккаунтов: почты, банковских приложений и мессенджеров. Проверьте, не используется ли один пароль повторно, включите двухфакторную аутентификацию и завершите активные сессии на незнакомых устройствах.</p><p>Если сервис сообщает об утечке, смените пароль прямо на официальном сайте. Не переходите по ссылкам из подозрительных писем — откройте приложение или введите адрес вручную.</p></div>
-            </article>
-
-            <article class="post-card" data-category="устройства">
-              <div class="post-meta"><span class="post-tag">Устройства</span><span>4 минуты чтения</span></div>
-              <h3>Публичный Wi-Fi: что выключить до подключения</h3>
-              <p>Короткая настройка телефона, которая снижает риск перехвата данных в кафе, аэропорту или отеле.</p>
-              <div class="post-footer"><time datetime="2026-11-02">02 ноября 2026</time><button class="read-button" data-read>Читать <span aria-hidden="true">↗</span></button></div>
-              <div class="post-full"><p>Отключите автоматическое подключение к открытым сетям, не передавайте важные данные без необходимости и после выхода удалите сеть из списка сохранённых. Для рабочих задач используйте мобильную сеть или проверенный VPN.</p></div>
-            </article>
-
-            <article class="post-card" data-category="аккаунты">
-              <div class="post-meta"><span class="post-tag">Аккаунты</span><span>5 минут чтения</span></div>
-              <h3>Надёжный пароль без головной боли</h3>
-              <p>Почему парольная фраза лучше набора случайных символов и как хранить всё безопасно.</p>
-              <div class="post-footer"><time datetime="2026-10-28">28 октября 2026</time><button class="read-button" data-read>Читать <span aria-hidden="true">↗</span></button></div>
-              <div class="post-full"><p>Соберите длинную фразу из нескольких несвязанных слов или используйте менеджер паролей. Для каждого сервиса нужен отдельный пароль, даже если это кажется неудобным.</p></div>
-            </article>
-
-            <article class="post-card" data-category="приватность">
-              <div class="post-meta"><span class="post-tag">Приватность</span><span>7 минут чтения</span></div>
-              <h3>Разрешения приложений: что можно забрать назад</h3>
-              <p>Разбираемся, каким приложениям действительно нужны камера, микрофон, контакты и геолокация.</p>
-              <div class="post-footer"><time datetime="2026-10-22">22 октября 2026</time><button class="read-button" data-read>Читать <span aria-hidden="true">↗</span></button></div>
-              <div class="post-full"><p>Раз в несколько месяцев открывайте настройки приватности и пересматривайте доступы. Разрешение «только во время использования» обычно достаточно для карт, камеры и заметок с геометками.</p></div>
-            </article>
-
-            <article class="post-card" data-category="устройства">
-              <div class="post-meta"><span class="post-tag">Устройства</span><span>3 минуты чтения</span></div>
-              <h3>Резервная копия — спокойствие на случай сбоя</h3>
-              <p>Минимальная схема копирования фотографий и документов, которую легко настроить один раз.</p>
-              <div class="post-footer"><time datetime="2026-10-16">16 октября 2026</time><button class="read-button" data-read>Читать <span aria-hidden="true">↗</span></button></div>
-              <div class="post-full"><p>Оставьте автоматическую копию включённой и иногда проверяйте, что файлы действительно открываются. Для важных документов полезно иметь вторую копию на другом носителе или в другом облаке.</p></div>
-            </article>
-          </div>
-          <p class="empty-state" id="empty-state" hidden>В этой категории пока нет постов</p>
-        </section>
-
-        <section class="checklist-section" id="checklist" aria-labelledby="checklist-title">
-          <div class="checklist-copy">
-            <p class="eyebrow">Быстрый старт</p>
-            <h2 id="checklist-title">5 минут на настройку</h2>
-            <p>Пройди пункты один за другим — и базовая защита уже станет заметно крепче.</p>
-            <div class="progress-line"><span></span></div>
-            <span class="progress-label">0 из 4 выполнено</span>
-          </div>
-          <div class="check-items">
-            <label class="check-item"><input type="checkbox" /><span class="custom-check"></span><span><strong>Включить 2FA</strong><small>Для почты и соцсетей</small></span></label>
-            <label class="check-item"><input type="checkbox" /><span class="custom-check"></span><span><strong>Обновить устройства</strong><small>Телефон, ноутбук, браузер</small></span></label>
-            <label class="check-item"><input type="checkbox" /><span class="custom-check"></span><span><strong>Проверить активные сессии</strong><small>Завершить незнакомые</small></span></label>
-            <label class="check-item"><input type="checkbox" /><span class="custom-check"></span><span><strong>Сделать резервную копию</strong><small>Фотографии и документы</small></span></label>
-          </div>
-        </section>
-
-        <section class="about-section" id="about" aria-labelledby="about-title">
-          <div><p class="eyebrow">Зачем этот блог</p><h2 id="about-title">Без паники, только понятные шаги</h2></div>
-          <p>Цифровая безопасность — это не один сложный инструмент, а набор небольших решений. Здесь мы собираем их в короткие инструкции, которые можно применить сразу.</p>
-        </section>
-      </main>
-
-      <footer class="site-footer">
-        <span>© 2026 Данные под защитой</span>
-        <span>Меньше риска — больше контроля</span>
-      </footer>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1012">
+  <meta name="description" content="Виталис Предикт — интерактивный проект о защите данных. Исследуйте сценарии угроз, создавайте пароли и проверяйте цифровые привычки.">
+  <title>Виталис Предикт — защита данных на шаг впереди</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" as="image" href="assets/hero.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <script src="tools.js" defer></script>
+</head>
+<body>
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h4l3-8 5 16 3-8h5"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m2-17a3 3 0 0 1 0 6m1 5a5 5 0 0 1 3 5v1"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8l-5-5Zm0 0v5h5M8 12h8m-8 4h5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7V5Z"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 8a8 8 0 1 0 0 8M20 3v5h-5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V3H3v13h5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
+<a class="skip-link" href="#main">К содержимому</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#" aria-label="Виталис Предикт — главная">
+      <svg class="brand-mark" viewBox="0 0 40 44" fill="none" aria-hidden="true"><path d="M4 5h10l6 15L26 5h10L20 39 4 5Z" stroke="currentColor" stroke-width="2"/><path d="m9 15 11 24 11-24M20 20v19" stroke="currentColor" stroke-width="2"/></svg>
+      <span>виталис<span class="brand-second">предикт<span class="brand-dot">.</span></span></span>
+    </a>
+    <nav id="main-nav" aria-label="Главная навигация">
+      <a href="#solutions">Возможности</a><a href="#platform">Платформа</a><a href="#tools">Инструменты</a><a href="#knowledge">База знаний</a>
+    </nav>
+    <div class="header-actions"><button class="button button-small button-quiet" data-open-modal="demo">Обсудить проект <svg class="icon"><use href="#i-up-right"/></svg></button><button id="menu-toggle" class="icon-button menu-toggle" aria-label="Открыть меню" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button></div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-image"><img src="assets/hero.jpg" alt="Коридор дата-центра с рядами серверного оборудования" width="1800" height="1200" fetchpriority="high"></div>
+    <div class="hero-shade"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span>Предиктивная защита данных</div>
+        <h1 id="hero-title">Защита данных.<br>На шаг<br><span>впереди.</span></h1>
+        <p class="hero-description">Замечайте риски до того, как они станут проблемой. Сохраняйте контроль над самым ценным — вашей информацией.</p>
+        <div class="hero-actions"><a href="#platform" class="button button-primary">Исследовать платформу <svg class="icon"><use href="#i-arrow"/></svg></a><a href="#tools" class="text-link">Проверить себя <svg class="icon"><use href="#i-up-right"/></svg></a></div>
+      </div>
+      <div class="hero-annotation" aria-hidden="true"><span class="annotation-corner"></span><div class="mono">VP / ПЕРИМЕТР 001</div><span class="annotation-line"></span><div class="annotation-bottom"><svg class="icon"><use href="#i-shield"/></svg><span>Контроль начинается<br>с видимости</span></div></div>
+      <div class="hero-bottom"><span class="mono hero-edition">Виталис Предикт / Интерактивный проект</span><a href="#approach" class="scroll-link">Узнать больше <span>↓</span></a></div>
     </div>
-    <script src="script.js"></script>
-  </body>
+  </section>
+
+  <section id="approach" class="approach-section">
+    <div class="container approach-inner"><p>Уверенность — это когда<br><span>вы видите полную картину.</span></p><div class="approach-points"><span><svg class="icon"><use href="#i-eye"/></svg>Видеть риски</span><span><svg class="icon"><use href="#i-lock"/></svg>Защищать доступ</span><span><svg class="icon"><use href="#i-wave"/></svg>Действовать вовремя</span></div></div>
+  </section>
+
+  <section id="solutions" class="section capabilities container">
+    <div class="section-heading"><div><div class="eyebrow section-label"><span>01</span> Возможности</div><h2>Меньше слепых зон.<br><span class="text-muted">Больше контроля.</span></h2></div><p class="section-description">От первого сигнала до понятного решения. Три уровня защиты в одной концепции.</p></div>
+    <div class="feature-grid">
+      <article class="feature-card feature-card-first"><img src="assets/analyst.jpg" alt="Операционный центр с рядами рабочих экранов" width="900" height="1100" loading="lazy"><div class="feature-overlay"></div><div class="feature-top"><span class="mono">01 / Наблюдать</span><svg class="icon"><use href="#i-wave"/></svg></div><div class="feature-copy"><h3>Заметить<br>раньше</h3><p>События, аномалии и подозрительная активность — в единой картине.</p><button class="round-link" data-open-modal="solution" data-topic="Мониторинг событий" aria-label="Обсудить мониторинг событий"><svg class="icon"><use href="#i-up-right"/></svg></button></div></article>
+      <article class="feature-card feature-card-middle"><img src="assets/chip.jpg" alt="Крупный план дорожек печатной платы" width="1200" height="1100" loading="lazy"><div class="feature-overlay"></div><div class="feature-top"><span class="mono">02 / Понимать</span><svg class="icon"><use href="#i-eye"/></svg></div><div class="feature-copy"><h3>Превращать<br>сигналы в решения</h3><p>Контекст каждого события помогает понять, что требует внимания прямо сейчас.</p><button class="round-link" data-open-modal="solution" data-topic="Анализ рисков" aria-label="Обсудить анализ рисков"><svg class="icon"><use href="#i-up-right"/></svg></button></div></article>
+      <article class="feature-card"><img src="assets/team.jpg" alt="Команда обсуждает работу за столом в офисе" width="900" height="1100" loading="lazy"><div class="feature-overlay"></div><div class="feature-top"><span class="mono">03 / Действовать</span><svg class="icon"><use href="#i-shield"/></svg></div><div class="feature-copy"><h3>Защищать<br>вместе</h3><p>Понятные приоритеты и цифровые привычки для всей команды.</p><button class="round-link" data-open-modal="solution" data-topic="Защита команды" aria-label="Обсудить защиту команды"><svg class="icon"><use href="#i-up-right"/></svg></button></div></article>
+    </div>
+    <div class="feature-details"><div><svg class="icon"><use href="#i-lock"/></svg><div><h4>Контроль доступа</h4><p>Принцип минимальных привилегий</p></div></div><div><svg class="icon"><use href="#i-file"/></svg><div><h4>Понятная отчётность</h4><p>От события к следующему действию</p></div></div><div><svg class="icon"><use href="#i-people"/></svg><div><h4>Культура безопасности</h4><p>Защита начинается с каждого</p></div></div></div>
+  </section>
+
+  <section id="platform" class="section platform-section">
+    <div class="container">
+      <div class="section-heading"><div><div class="eyebrow section-label"><span>02</span> Платформа в действии</div><h2>Один экран.<br><span class="text-muted">Полная картина.</span></h2></div><div class="section-description"><p>Выберите сценарий и посмотрите, как сигнал превращается в действие.</p><span class="demo-caption"><span class="status-dot"></span>Учебная симуляция · синтетические данные</span></div></div>
+      <div class="console">
+        <aside class="console-sidebar"><div class="console-logo"><svg class="icon"><use href="#i-shield"/></svg><span>VP / control</span></div><div class="console-nav"><span class="selected"><svg class="icon"><use href="#i-grid"/></svg>Обзор защиты</span><span><svg class="icon"><use href="#i-wave"/></svg>События<span class="nav-count">3</span></span><span><svg class="icon"><use href="#i-lock"/></svg>Доступы</span><span><svg class="icon"><use href="#i-file"/></svg>Отчёты</span></div><div class="console-workspace"><span class="workspace-icon">V</span><div>Project workspace<small>Демонстрационный контур</small></div></div></aside>
+        <div class="console-main">
+          <div class="console-header"><div><span class="mono">Обзор безопасности</span><h3>Ваш цифровой периметр</h3></div><span class="console-date mono">Демо / 24 часа</span></div>
+          <div class="console-stats"><div><span>Источников событий</span><strong>12<span class="stat-unit">/ 12</span></strong><small><span class="status-dot"></span>В симуляции</small></div><div><span>Событий в сценарии</span><strong>03</strong><small>От обнаружения до реакции</small></div><div class="risk-card"><span>Уровень риска</span><strong id="risk-value">—</strong><small id="risk-label">Запустите сценарий</small></div></div>
+          <div class="console-chart"><div class="chart-heading"><h4>Активность периметра</h4><span><i></i>События / условная шкала</span></div><div class="chart-wrap"><div class="chart-labels mono"><span>80</span><span>40</span><span>0</span></div><svg class="activity-chart" viewBox="0 0 800 150" preserveAspectRatio="none" role="img" aria-label="Иллюстративный график активности: низкая фоновая активность, один выраженный пик, возвращение к базовой линии"><defs><linearGradient id="chart-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c0ef74" stop-opacity=".18"/><stop offset="100%" stop-color="#c0ef74" stop-opacity="0"/></linearGradient></defs><path class="chart-grid" d="M0 10H800M0 70H800M0 130H800"/><path fill="url(#chart-fill)" d="M0 120 30 116 52 120 75 106 96 113 116 107 138 116 160 99 184 108 210 100 238 111 258 104 282 111 305 96 324 102 344 87 367 96 389 73 411 98 432 70 452 17 472 56 493 88 515 92 537 108 561 100 583 113 608 104 635 111 661 99 687 110 711 104 735 117 761 110 800 114V150H0Z"/><path class="chart-line" d="M0 120 30 116 52 120 75 106 96 113 116 107 138 116 160 99 184 108 210 100 238 111 258 104 282 111 305 96 324 102 344 87 367 96 389 73 411 98 432 70 452 17 472 56 493 88 515 92 537 108 561 100 583 113 608 104 635 111 661 99 687 110 711 104 735 117 761 110 800 114"/><path class="chart-marker" d="M452 0V150"/><circle cx="452" cy="17" r="4" fill="#c0ef74"/></svg><span class="chart-flag mono">Аномалия</span></div><div class="chart-times mono"><span>00:00</span><span>04:00</span><span>08:00</span><span>12:00</span><span>16:00</span><span>20:00</span><span>24:00</span></div></div>
+          <div class="console-events"><div class="events-heading"><h4>Лента событий</h4><span id="demo-state" aria-live="polite">Ожидание сценария</span></div><div id="event-list"><div class="event-placeholder"><svg class="icon"><use href="#i-wave"/></svg>Запустите сценарий, чтобы проследить цепочку событий</div></div></div>
+        </div>
+      </div>
+      <div class="scenario-control"><div class="scenario-intro"><span class="mono">Попробуйте сценарий</span><div class="scenario-tabs" role="group" aria-label="Сценарий угрозы"><button class="active" data-scenario="phishing" aria-pressed="true">Фишинговое письмо</button><button data-scenario="export" aria-pressed="false">Выгрузка данных</button><button data-scenario="login" aria-pressed="false">Необычный вход</button></div></div><div class="scenario-details"><div><h4 id="scenario-title">Фишинговое письмо</h4><p id="scenario-description">Ссылка из письма ведёт на подозрительный домен. Проследите путь от сигнала до рекомендации.</p></div><div class="scenario-buttons"><button id="run-scenario" class="button button-primary"><svg class="icon"><use href="#i-play"/></svg>Запустить</button><button id="reset-scenario" class="icon-button" aria-label="Сбросить сценарий"><svg class="icon"><use href="#i-refresh"/></svg></button><button id="export-report" class="icon-button" aria-label="Скачать отчёт о сценарии"><svg class="icon"><use href="#i-download"/></svg></button></div></div></div>
+    </div>
+  </section>
+
+  <section class="manifesto"><img src="assets/city.jpg" width="1800" height="1000" loading="lazy" alt="Вечерний город и освещённые окна офисных зданий"><div class="manifesto-shade"></div><div class="container manifesto-content"><div class="eyebrow">За каждой записью — чья-то история</div><h2>Данные — цифровые.<br>Ответственность —<br><span>настоящая.</span></h2><p>Переписка, идеи, работа целой команды.<br>Мы создали этот проект, чтобы сделать<br>защиту информации понятнее.</p><a href="#tools" class="text-link">Начать с простых действий <svg class="icon"><use href="#i-arrow"/></svg></a></div><span class="manifesto-coordinate mono">VP / HUMAN FIRST</span></section>
+
+  <section id="tools" class="section tools-section">
+    <div class="container"><div class="section-heading"><div><div class="eyebrow section-label"><span>03</span> Личная лаборатория</div><h2>Защита начинается<br>с ваших действий.</h2></div><p class="section-description">Три инструмента, которые можно попробовать прямо сейчас. Обработка выполняется в вашем браузере.</p></div>
+      <div class="tool-tabs" role="tablist" aria-label="Инструменты безопасности"><button id="tab-password" data-tool-tab="password" class="active" role="tab" aria-selected="true" aria-controls="panel-password"><span class="mono">01</span>Генератор паролей<svg class="icon"><use href="#i-arrow"/></svg></button><button id="tab-redact" data-tool-tab="redact" role="tab" aria-selected="false" aria-controls="panel-redact"><span class="mono">02</span>Обезличивание текста<svg class="icon"><use href="#i-arrow"/></svg></button><button id="tab-audit" data-tool-tab="audit" role="tab" aria-selected="false" aria-controls="panel-audit"><span class="mono">03</span>Цифровой чек-ап<svg class="icon"><use href="#i-arrow"/></svg></button></div>
+      <div id="panel-password" class="tool-panel active" role="tabpanel" aria-labelledby="tab-password" data-tool-panel="password"><div class="tool-intro"><svg class="tool-icon"><use href="#i-lock"/></svg><h3>Сильнее, чем<br>имя вашего кота.</h3><p>Создайте случайный пароль для нового аккаунта. Для каждого сервиса используйте отдельный пароль.</p><span class="local-note"><svg class="icon"><use href="#i-shield"/></svg>Генерируется локально</span></div><div class="tool-workspace"><label for="password-output" class="field-label">Ваш новый пароль</label><div class="password-field"><input id="password-output" readonly aria-label="Сгенерированный пароль" spellcheck="false"><button id="copy-password" class="icon-button" aria-label="Скопировать пароль"><svg class="icon"><use href="#i-copy"/></svg></button></div><div class="strength-track"><span id="password-strength"></span></div><div class="strength-label"><span id="password-strength-label">Оценка пароля</span><span class="mono">Локальная оценка</span></div><div class="range-label"><label for="password-length">Длина пароля</label><output id="length-value" for="password-length">20</output></div><input id="password-length" type="range" min="12" max="40" value="20"><div class="password-options"><label><input id="include-upper" type="checkbox" checked><span>A–Z</span></label><label><input id="include-digits" type="checkbox" checked><span>0–9</span></label><label><input id="include-symbols" type="checkbox" checked><span>!@#$</span></label></div><button id="generate-password" class="button button-dark">Создать другой пароль <svg class="icon"><use href="#i-refresh"/></svg></button><p id="password-note" class="tool-footnote">Не используйте реальные пароли для экспериментов на незнакомых сайтах.</p></div></div>
+      <div id="panel-redact" class="tool-panel" role="tabpanel" aria-labelledby="tab-redact" data-tool-panel="redact" hidden><div class="tool-intro"><svg class="tool-icon"><use href="#i-eye"/></svg><h3>Поделиться смыслом.<br>Скрыть личное.</h3><p>Замените распознаваемые адреса почты, телефоны, номера карт и IP-адреса перед публикацией текста.</p><span class="local-note"><svg class="icon"><use href="#i-shield"/></svg>Текст не отправляется на сервер</span></div><div class="tool-workspace"><label class="field-label" for="redact-input">Исходный текст</label><textarea id="redact-input" rows="4" spellcheck="false">Свяжитесь с Анной: anna@example.com, +7 (999) 123-45-67. Тестовый адрес сервера: 192.168.1.24.</textarea><div class="redact-actions"><button id="redact-button" class="button button-dark">Обезличить <svg class="icon"><use href="#i-arrow"/></svg></button><button id="redact-reset" class="text-button">Очистить</button><span id="redact-count" class="mono" aria-live="polite">Замен: 0</span></div><label class="field-label">Результат</label><pre id="redact-output" aria-live="polite">Здесь появится обработанный текст</pre><p class="tool-footnote">Шаблоны могут пропустить чувствительные данные. Проверьте результат вручную; используйте вымышленные примеры.</p></div></div>
+      <div id="panel-audit" class="tool-panel" role="tabpanel" aria-labelledby="tab-audit" data-tool-panel="audit" hidden><div class="tool-intro"><svg class="tool-icon"><use href="#i-shield"/></svg><h3>Пять привычек.<br>Один первый шаг.</h3><p>Отметьте то, что уже делаете. Получите список следующих действий для вашей цифровой гигиены.</p><span class="local-note">Самооценка · не аудит инфраструктуры</span></div><div class="tool-workspace audit-workspace"><form id="audit-form"><label><input type="checkbox" name="mfa"><span>Включаю двухфакторную аутентификацию</span></label><label><input type="checkbox" name="manager"><span>Использую менеджер уникальных паролей</span></label><label><input type="checkbox" name="backup"><span>Делаю и проверяю резервные копии</span></label><label><input type="checkbox" name="updates"><span>Регулярно обновляю устройства</span></label><label><input type="checkbox" name="access"><span>Проверяю доступы и активные сеансы</span></label></form><div class="audit-result"><div class="audit-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50"/><circle id="audit-progress" cx="60" cy="60" r="50" stroke-dasharray="314.159" stroke-dashoffset="314.159"/></svg><span><strong id="audit-score">0</strong><small>из 100</small></span></div><div><h4 id="audit-message" aria-live="polite">Начните с малого</h4><ul id="audit-recommendations"></ul></div></div></div></div>
+    </div>
+  </section>
+
+  <section id="knowledge" class="section knowledge-section container"><div class="section-heading"><div><div class="eyebrow section-label"><span>04</span> База знаний</div><h2>Понимать угрозы —<br><span class="text-muted">уже преимущество.</span></h2></div><p class="section-description">Коротко о том, что помогает защищать данные каждый день.</p></div><div class="article-grid"><article class="article-card"><button data-open-article="phishing" aria-label="Читать: Как распознать фишинг"><div class="article-image"><img src="assets/laptop.jpg" alt="Ноутбук на рабочем столе" width="900" height="650" loading="lazy"><span class="article-arrow"><svg class="icon"><use href="#i-up-right"/></svg></span></div><div class="article-meta"><span>Личная безопасность</span><span>3 мин</span></div><h3>Вам письмо.<br>А можно ли ему верить?</h3><p>Сигналы фишинга, которые стоит заметить до первого клика.</p></button></article><article class="article-card"><button data-open-article="zero" aria-label="Читать: Принцип минимального доверия"><div class="article-image"><img src="assets/office.jpg" alt="Стеклянная архитектура офисного здания" width="900" height="650" loading="lazy"><span class="article-arrow"><svg class="icon"><use href="#i-up-right"/></svg></span></div><div class="article-meta"><span>Для команды</span><span>4 мин</span></div><h3>Доверие — хорошо.<br>Проверка — надёжнее.</h3><p>Почему доступ к данным должен зависеть от задачи, а не от привычки.</p></button></article><article class="article-card"><button data-open-article="backups" aria-label="Читать: Резервные копии"><div class="article-image"><img src="assets/abstract.jpg" alt="Архитектурные линии и конструктивные детали" width="900" height="650" loading="lazy"><span class="article-arrow"><svg class="icon"><use href="#i-up-right"/></svg></span></div><div class="article-meta"><span>Практика</span><span>3 мин</span></div><h3>План Б для ваших<br>самых важных файлов.</h3><p>Резервная копия имеет смысл, когда её можно восстановить.</p></button></article></div></section>
+
+  <section class="section faq-section container"><div><div class="eyebrow section-label"><span>05</span> Есть вопросы</div><h2>Разберёмся<br><span class="text-muted">в деталях.</span></h2><p>Прозрачность — тоже часть<br>хорошей защиты.</p></div><div class="faq-list"><details open><summary>Что такое «Виталис Предикт»?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Это интерактивная концепция проекта о защите данных. Сайт показывает подход к мониторингу рисков и даёт несколько работающих инструментов для личной цифровой гигиены.</p></details><details><summary>Платформа действительно отслеживает угрозы?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Панель на сайте — учебная симуляция на синтетических данных. Она не подключается к вашей сети и не сканирует устройства. Сценарии помогают понять логику обнаружения и реакции.</p></details><details><summary>Куда отправляются данные из инструментов?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Генератор паролей, обезличивание и чек-ап работают в браузере, без отправки содержимого на сервер. На сайте нет аналитических трекеров. Сайт не записывает введённые значения в хранилище браузера.</p></details><details><summary>Можно ли использовать проект для презентации?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Да. Запустите сценарий, скачайте учебный отчёт и продемонстрируйте инструменты. Проект работает как обычный статический сайт; серверная интеграция для демонстрации не требуется.</p></details><details><summary>Как обсудить развитие проекта?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Нажмите «Обсудить проект», заполните короткую форму и скачайте текстовую заявку. Это локальная заготовка для обсуждения: автоматической отправки сообщений на сайте нет.</p></details></div></section>
+
+  <section class="cta-section"><div class="container cta-inner"><div class="eyebrow"><span class="status-dot"></span>Следующий шаг — за вами</div><div class="cta-row"><h2>Давайте защитим<br>то, что <span>важно.</span></h2><button class="button button-primary" data-open-modal="demo">Обсудить проект <svg class="icon"><use href="#i-up-right"/></svg></button></div><div class="cta-bottom"><p>От понятной идеи — к осознанной защите данных.</p><span class="mono">VITALIS PREDICT / 2026</span></div></div></section>
+</main>
+<footer class="site-footer container"><a class="brand footer-brand" href="#"><svg class="brand-mark" viewBox="0 0 40 44" fill="none" aria-hidden="true"><path d="M4 5h10l6 15L26 5h10L20 39 4 5Z" stroke="currentColor" stroke-width="2"/><path d="m9 15 11 24 11-24M20 20v19" stroke="currentColor" stroke-width="2"/></svg><span>виталис<span class="brand-second">предикт.</span></span></a><div class="footer-note">© 2026 Виталис Предикт<br><span>Демонстрационный проект о защите данных</span></div><a href="assets/credits.html" target="_blank" rel="noopener" class="footer-credits">Фото и лицензии <svg class="icon"><use href="#i-up-right"/></svg></a><button id="back-top" class="icon-button" aria-label="Вернуться наверх">↑</button></footer>
+
+<dialog id="request-dialog" class="dialog" aria-labelledby="request-title" aria-describedby="request-description"><button id="dialog-close" class="icon-button dialog-close" aria-label="Закрыть"><svg class="icon"><use href="#i-close"/></svg></button><span class="eyebrow">Виталис Предикт / Контакт</span><h2 id="request-title">У защиты есть<br>точка начала.</h2><p class="dialog-description" id="request-description">Подготовьте заявку для обсуждения проекта. Она сохранится файлом только на вашем устройстве.</p><form id="request-form"><label for="request-name">Ваше имя</label><input id="request-name" name="name" autocomplete="name" required maxlength="80" placeholder="Как к вам обращаться"><label for="request-email">Электронная почта</label><input id="request-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="name@example.com"><label for="request-interest">Что вас интересует</label><select id="request-interest" name="interest"><option>Знакомство с проектом</option><option>Мониторинг событий</option><option>Анализ рисков</option><option>Защита команды</option><option>Развитие проекта</option></select><p class="form-note">Данные не отправляются. Не указывайте конфиденциальную информацию.</p><button id="request-submit" type="submit" class="button button-primary">Скачать заявку <svg class="icon"><use href="#i-download"/></svg></button></form><div id="form-success" hidden><svg class="tool-icon"><use href="#i-check"/></svg><h3>Заявка подготовлена</h3><p>Проверьте загруженный файл. Его можно использовать как основу для обсуждения проекта.</p></div></dialog>
+<dialog id="article-dialog" class="dialog article-dialog" aria-labelledby="article-title"><button id="article-close" class="icon-button dialog-close" aria-label="Закрыть статью"><svg class="icon"><use href="#i-close"/></svg></button><span class="eyebrow">Виталис Предикт / База знаний</span><h2 id="article-title"></h2><div id="article-body"></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
 </html>
